@@ -1,4 +1,5 @@
 ## 파일 저장
+Processing 파일이 있는 위치에 측정한 Data를 Excel(.csv)형태로 저장
 
 ## Code
     Table imuLog;    //저장할 Table 이름
