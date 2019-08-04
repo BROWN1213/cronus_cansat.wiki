@@ -1,0 +1,30 @@
+<pre><code>import controlP5.*;
+
+ControlP5 cp5;
+
+void setup(){
+  size(600,600);
+  cp5 = new ControlP5(this); 
+  //ControlP5 컨트롤러 생성
+  
+  cp5.addButton("IN")
+     //Set the position of the button : (X,Y)
+     .setPosition(550,100)
+     //Set the size of the button : (X,Y)
+     .setSize(30,30)
+     //Set the pre-defined Value of the button : (int)
+     .setValue(0)
+     //set the way it is activated : RELEASE the mouseboutton or PRESS it
+     .activateBy(ControlP5.RELEASE);
+     ;
+  
+  cp5.getController("IN")
+     .getCaptionLabel()
+     .toUpperCase(false)
+     .setSize(30)
+     .setText("+"); 
+}
+
+void draw(){
+  
+}</code></pre>
